@@ -1,0 +1,45 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64"
+     width="64" height="64">
+
+  <!-- Dropdown panel -->
+  <rect x="15" y="12"
+        width="43" height="47"
+        rx="5"
+        fill="#e9eef5"
+        stroke="#34495e"
+        stroke-width="2.5"/>
+
+  <!-- Menu entries -->
+  <g stroke="#34495e"
+     stroke-width="3"
+     stroke-linecap="round">
+    <path d="M29 24 H49"/>
+    <path d="M29 35 H49"/>
+    <path d="M29 46 H49"/>
+  </g>
+
+  <!-- Menu entry icons -->
+  <g fill="#2980b9">
+    <circle cx="22" cy="24" r="2.5"/>
+    <circle cx="22" cy="35" r="2.5"/>
+    <circle cx="22" cy="46" r="2.5"/>
+  </g>
+
+  <!-- Hamburger button -->
+  <rect x="4" y="5"
+        width="32" height="32"
+        rx="6"
+        fill="#2878c7"
+        stroke="#1b4f72"
+        stroke-width="2.5"/>
+
+  <g stroke="#ffffff"
+     stroke-width="3"
+     stroke-linecap="round">
+    <path d="M12 14 H28"/>
+    <path d="M12 21 H28"/>
+    <path d="M12 28 H28"/>
+  </g>
+</svg>

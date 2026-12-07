@@ -9,7 +9,7 @@
     <license file="LICENSE">LGPL-2.1-or-later</license>
     <url type="repository" branch="main">https://github.com/inspirementt/freecad-compactmenu</url>
     <url type="readme">https://github.com/inspirementt/freecad-compactmenu/raw/main/README.md</url>
-    <icon>reecad/TCompactMenu/Resources/icons/compact-menu.svg</icon>
+    <icon>freecad/CompactMenu/Resources/icons/compact-menu.svg</icon>
     <content>
         <other>
             <name>Compact Menu</name>
